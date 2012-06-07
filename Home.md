@@ -1,4 +1,4 @@
-# How is WebDriverJS positioned amongst other WebDriver Javascript implementations?
+## How is WebDriverJS positioned amongst other WebDriver Javascript implementations?
 
 WebDriverJS (this repo) is _not_ the [official](https://code.google.com/p/selenium/wiki/WebDriverJs) (i.e. maintained by core Selenium developers) WebDriver Javascript implementation, despite having the same naming.
 
