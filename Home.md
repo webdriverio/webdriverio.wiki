@@ -1,6 +1,6 @@
-## How is WebDriverJS positioned amongst other WebDriver Javascript implementations?
+## How is WebdriverIO positioned amongst other WebDriver Javascript implementations?
 
-WebDriverJS (this repo) is _not_ the [official](https://code.google.com/p/selenium/wiki/WebDriverJs) (i.e. maintained by core Selenium developers) WebDriver Javascript implementation, despite having the same naming.
+WebdriverIO (this repo) is _not_ the [official](https://code.google.com/p/selenium/wiki/WebDriverJs) (i.e. maintained by core Selenium developers) WebDriver Javascript implementation. However it was the first Webdriver package on NPM and is actively developed since then.
 
 [WebDriverNode](http://search.npmjs.org/#/webdriverNode) is a fork of this repo published under a different name on NPM, with unknown added features.
 
